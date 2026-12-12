@@ -264,7 +264,25 @@ export const AuditHistoryPanel: React.FC<AuditHistoryPanelProps> = ({
       )}
 
       {viewMode === 'android' && (
-        <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs space-y-3">
+        <div className="p-4 bg-slate-50 border border-slate-200 rounded-lg text-xs space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
+            <div>
+              <div className="font-semibold text-slate-900">
+                Motor Python Autónomo (1 ficheiro, zero dependências externas)
+              </div>
+              <p className="text-slate-600 mt-0.5">
+                Corre diretamente no Python já instalado no seu computador sem precisar de pip install.
+              </p>
+            </div>
+            <a
+              href="/api/download/standalone-python"
+              download="bacbo_motor.py"
+              className="px-3.5 py-2 text-xs font-semibold text-white bg-slate-900 hover:bg-slate-800 rounded-lg transition-colors whitespace-nowrap shrink-0"
+            >
+              Descarregar bacbo_motor.py
+            </a>
+          </div>
+
           <div className="flex items-center gap-2 font-semibold text-slate-900">
             <ShieldCheck className="w-4 h-4 text-emerald-700" />
             Arquitetura Segura de Comunicação Android ↔ Motor Python (FastAPI)

@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import express, { type Request, type Response } from 'express';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
 const PYTHON_HOST = '127.0.0.1';
 const PYTHON_PORT = Number(process.env.PYTHON_ENGINE_PORT || 8001);
 const PYTHON_BASE_URL = `http://${PYTHON_HOST}:${PYTHON_PORT}`;
@@ -93,6 +93,15 @@ async function bootstrap() {
 
   const app = express();
   app.use(express.json({ limit: '4mb' }));
+
+  app.get('/api/download/standalone-python', (_req: Request, res: Response) => {
+    const filePath = path.resolve(process.cwd(), 'standalone_python', 'bacbo_motor.py');
+    if (!fs.existsSync(filePath)) {
+      res.status(404).json({ detail: 'Ficheiro standalone não encontrado.' });
+      return;
+    }
+    res.download(filePath, 'bacbo_motor.py');
+  });
 
   // Proxy all /api/* requests to the Python FastAPI engine
   app.use('/api', async (req: Request, res: Response) => {
