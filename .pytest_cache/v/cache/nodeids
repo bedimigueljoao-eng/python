@@ -1,0 +1,14 @@
+[
+  "tests/test_prediction_engine.py::test_causal_features_have_no_future_leakage",
+  "tests/test_prediction_engine.py::test_ensemble_adaptive_and_divergence",
+  "tests/test_prediction_engine.py::test_fastapi_endpoints",
+  "tests/test_prediction_engine.py::test_insufficient_data_abstains_honestly",
+  "tests/test_prediction_engine.py::test_markov_order_support_counts",
+  "tests/test_prediction_engine.py::test_normalization_and_bulk_parsing",
+  "tests/test_prediction_engine.py::test_realtime_service_immutability_and_audit_correction",
+  "tests/test_prediction_engine.py::test_scoring_rules",
+  "tests/test_prediction_engine.py::test_statistical_tests_holm_bonferroni_and_intervals",
+  "tests/test_prediction_engine.py::test_strategies_produce_distinct_valid_outputs",
+  "tests/test_prediction_engine.py::test_visual_bar_and_hit_rate_excludes_pending",
+  "tests/test_prediction_engine.py::test_walk_forward_backtesting_no_leakage"
+]

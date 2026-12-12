@@ -1,0 +1,6 @@
+{
+  "name": "Bac Bo Intelligent Prediction Engine",
+  "description": "Multi-strategy statistical analysis, machine learning, walk-forward backtesting, and auditable prediction tracking engine in Python.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
